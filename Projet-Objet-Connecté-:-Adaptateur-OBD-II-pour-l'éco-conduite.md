@@ -29,36 +29,33 @@ Le schéma de branchement, le guide d'installation et la documentation utilisate
  
 ## Utilisation actuelle
  
-Afin de se rapprocher au plus des objectifs présentés dans la section problématique, notre prototype actuellement récupère via l'Arduino, toutes les données possibles sur le modèle de voiture suivant : Citroën C3 de 2010.
+Afin de se rapprocher au mieux des objectifs présentés dans la section problématique et avec le temps que nous avions pour travailler sur ce projet, nous avons réussi à créer un prototype qui, à l'heure actuelle, collecte toutes les données disponibles sur les modèles suivants : 
+* Citroën C3 II de 2010.
+* Peugeot 508 Hybride de 2012
+
+Sur ces modèles, les données disponibles sont à minima :
+* Charge moteur calculée en %, PID `0x04`
+* Température du liquide de refroidissement moteur en °C, PID `0x05`
+* Pression d’admission absolue en kPa, PID `0x0B`
+* Régime moteur en tours/min, PID `0x0C`
+* Vitesse du véhicule en km/h, PID `0x0D`
+* Température d’air d’admission en °C, PID `0x0F`
+* Débit d’air mesuré par le débitmètre en g/s, PID `0x10`
+* Pression de carburant dans la rampe d’injection en kPa, PID `0x23`
+
+Ces données sont très probablement disponibles également sur d'autres véhicules mais nous n'avons pas eu l'occasion de réellement travailler sur d'autres modèles que ceux-ci.
  
-Sur ce modèe les données disponible sont :
-- Charge moteur calculée en %, PID 0x04
-- Température du liquide de refroidissement moteur en °C, PID 0x05
-- Pression d’admission absolue en kPa, PID 0x0B
-- Régime moteur en tours/min, PID 0x0C
-- Vitesse du véhicule en km/h, PID 0x0D
-- Température d’air d’admission en °C, PID 0x0F
-- Débit d’air mesuré par le débitmètre en g/s, PID 0x10
-- Pression de carburant dans la rampe d’injection en kPa, PID 0x23
- 
-Après traitement des données nous obtenons par exemple les deux courbes suivantes, reliant la vitesse et le régime moteur, sur un trajet test :
+Après un traitement des données, nous pouvons obtenir différentes représentations comme par exemple les deux courbes suivantes, comparant l'évolution de la vitesse et du régime moteur sur un trajet de test, en fonction du temps :
  
 ![vitesse_regime](https://user-images.githubusercontent.com/120036074/211357325-6c078a29-eb1c-4fb1-b862-23e47ba056fe.png)
  
-Nous avons malheureusement rencontré des problèmes sur la liaison bluetooth, la liaison entre l'application et la carte Arduino à été faite par un transfert de fichier.
+Nous avons malheureusement rencontré quelques difficultés décrites dans la partie "Bilan du projet" indépendantes de notres volonté, qui ne nous ont pas permis de réaliser un prototype de bout-en-bout (de la collecte des données à l'affichage en temps réel dans l'application), sans passer par un ordinateur intermédiaire.
+
  
 [VOIR CE QU'ON PEUT FAIRE SUR L'APPLICATION ET DIRE CE QU'ON PEUT AFFICHER]
  
- 
-## Utilisation voulu
- 
-Le principal point observé durant le projet est que les données proposées dans le calculateur de la voiture dépendent de ce que le constructeur autorise à montrer. C'est pourquoi nous pouvons actuellement accéder uniquement à la liste des PID ci-dessus.
- 
-Suivant la liste des objectifs proposés dans le cahier des charges, les données nous permettent d'observer si le conducteur ne se situe pas en sous ou sur régime, ce qui est possible de détecter via l'application.
-
 
 # Budget approximatif
- 
 ## Coût Matériel
  
 Le matériel utilisé est entièrement fourni et disponible au fablab et coûterait au maximum une centaine d'euros afin de le reproduire chez soi.
@@ -75,7 +72,13 @@ Nous pouvons dire qu'en plus des séances proposées (en moyenne 2h15 par semain
 
 
 # Bilan du projet
-Ce projet permet bien re récupérer des données d'une voiture en temps réel afin de pouvoir les traiter. Même si les composants hardware nous on posé problème, nous pouvons bien observé un tracé de vitesse et étudier si le comportement du conducteur aurait pu être amélioré dans son utilisation de l'accélérateur et de sa boîte de vitesse.
+Ce projet est une base solide pour un travail sur l'exploitation des données disponibles sur la prise de diagnostique d'un véhicule automobile : il permet bien de récupérer ces données, de pouvoir les traiter, de les afficher sur une application cliente et de proposer, comme nous l'avons vu dans l'exemple précédent, d'étudier la conduite de l'utilisateur. Nous pouvons dire que compte tenu des ressources à notre disposition, nous avons répondu à notre problématique.
+ 
+Le principal point que nous avons observé durant le projet est que les données proposées par le système de diagnotique d'un véhicule dépend de ce que le constructeur autorise à montrer, malgré le fait que le protocole OBD-II réponde à une norme ISO. C'est pour cela que nous ne pouvons actuellement n'accéder qu'aux données correspondant aux PIDs présentés précédemment.
+
+Pour l'instant, les données nous permettent d'observer les moments où le conducteur se situe en sous ou sur régime moteur via l'application.
+
+Néanmoins, nous avons rencontré plusieurs difficultés liées aux conditions de développement qui nécessitent d'avoir un véhicule à disposition, et du matériel fourni par le FabLab qui n'est pas toujours d'une très grande fiabilité et nous a fait perdre beucoup de temps. Ce fut le cas notamment du module bluetooth qui, malgré nos différentes configurations (changement de carte Arduino, changement de module bluetooth, changement du schéma de branchements, vérification au multimètre du pont diviseur de tension et de la tension dans la breadboard, ...), n'a pas réussi à fonctionner de manière déterministe. Nous avons donc préféré remplacer la liaison bluetooth entre le prototype et l'application par un système d'export/import des données récoltées. Nous n'avons donc pas de visualisation en temps réel des données sur l'application, mais nous les avons à posteriori.
 
 
 # Poursuite du travail
