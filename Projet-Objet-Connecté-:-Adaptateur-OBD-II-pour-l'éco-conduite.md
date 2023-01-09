@@ -50,8 +50,12 @@ Après un traitement des données, nous pouvons obtenir différentes représenta
 ![vitesse_regime](https://user-images.githubusercontent.com/120036074/211357325-6c078a29-eb1c-4fb1-b862-23e47ba056fe.png)
 
 
- 
-[VOIR CE QU'ON PEUT FAIRE SUR L'APPLICATION ET DIRE CE QU'ON PEUT AFFICHER REMI C'EST À TOI]
+L'application permet un traitement des données et un affichage plus ergonomique. Le but initial était d'afficher en temps réel les données de conduite et de donner des conseils de conduite. Cependant, n'étant pas parvenus à faire communiquer l'application avec la carte Arduino, celle-ci simule le résultat que l'on aurait dû obtenir à postériori.
+
+Dans l'application, on peut utiliser le bouton "Importer des données" pour importer une trace de trajet enregistrée depuis l'arduino. Une fois la trace importée, la simulation se lance. En temps réel, on voit alors évoluer le compte-tours et le compteur de vitesse.
+
+En plus du retour direct, l'application donne des conseils de conduite (en rouge). Elle trace également des courbes représentant l'historique de la vitesse et du régime moteur.
+
 
 
 Nous avons malheureusement rencontré quelques difficultés décrites dans la partie "Bilan du projet" indépendantes de notres volonté, qui ne nous ont pas permis de réaliser un prototype de bout-en-bout (de la collecte des données à l'affichage en temps réel dans l'application), sans passer par un ordinateur intermédiaire.
