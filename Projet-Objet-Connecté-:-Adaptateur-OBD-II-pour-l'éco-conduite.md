@@ -96,7 +96,6 @@ Bien que dans l'état actuel du développement notre prototype soit assez minima
     * Vérification de l’optimisation du rapport de vitesse
     * Analyse des types d’accélérations (conduite plus ou moins nerveuse)
     * Affichage de la consommation instantanée et de la consommation moyenne
-    * Vérification du moteur allumé à l’arrêt
     * Calcul du temps d’arrêt en embouteillages pour conseiller d’arrêter le moteur au moment optimum
     * Divers rappels d’entretien du véhicule : pression des pneus, vérification des éclairages, passage du contrôle technique, prochaine révision
     * Rappel d'extinction des feux après être sorti d’un tunnel
