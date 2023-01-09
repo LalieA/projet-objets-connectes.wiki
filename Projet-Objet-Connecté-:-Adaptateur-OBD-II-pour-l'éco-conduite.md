@@ -31,7 +31,7 @@ Nous avons réalisé ce prototype avec le matériel suivant :
  
 Afin de se rapprocher au plus des objectifs présentés dans la section problématique, notre prototype actuellement récupère via l'Arduino, toutes les données possibles sur le modèle de voiture suivant : Citroën C3 de 2010.
  
-Sur ce modèe les données disponible sont :
+Sur ce modèle les données disponibles sont :
 - Charge moteur calculée en %, PID 0x04
 - Température du liquide de refroidissement moteur en °C, PID 0x05
 - Pression d’admission absolue en kPa, PID 0x0B
@@ -43,7 +43,7 @@ Sur ce modèe les données disponible sont :
  
 Après traitement des données nous obtenons par exemple les deux courbes suivantes, reliant la vitesse et le régime moteur, sur un trajet test :
  
-[COURBE]
+![courbes](courbe_vitesse_regime.png)
  
 Nous avons malheureusement rencontré des problèmes sur la liaison bluetooth, la liaison entre l'application et la carte Arduino à été faite par un transfert de fichier.
  
