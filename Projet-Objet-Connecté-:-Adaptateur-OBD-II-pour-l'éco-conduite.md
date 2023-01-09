@@ -25,8 +25,54 @@ Nous avons réalisé ce prototype avec le matériel suivant :
 
 # Scénario d'utilisation
 
+# Scénario d'utilisation
+ 
+## Utilisation actuelle
+ 
+Afin de se rapprocher au plus des objectifs présentés dans la section problématique, notre prototype actuellement récupère via l'Arduino, toutes les données possibles sur le modèle de voiture suivant : Citroën C3 de 2010.
+ 
+Sur ce modèe les données disponible sont :
+- Charge moteur calculée en %, PID 0x04
+- Température du liquide de refroidissement moteur en °C, PID 0x05
+- Pression d’admission absolue en kPa, PID 0x0B
+- Régime moteur en tours/min, PID 0x0C
+- Vitesse du véhicule en km/h, PID 0x0D
+- Température d’air d’admission en °C, PID 0x0F
+- Débit d’air mesuré par le débitmètre en g/s, PID 0x10
+- Pression de carburant dans la rampe d’injection en kPa, PID 0x23
+ 
+Après traitement des données nous obtenons par exemple les deux courbes suivantes, reliant la vitesse et le régime moteur, sur un trajet test :
+ 
+[COURBE]
+ 
+Nous avons malheureusement rencontré des problèmes sur la liaison bluetooth, la liaison entre l'application et la carte Arduino à été faite par un transfert de fichier.
+ 
+[VOIR CE QU'ON PEUT FAIRE SUR L'APPLICATION ET DIRE CE QU'ON PEUT AFFICHER]
+ 
+ 
+## Utilisation voulu
+ 
+Le principal point observé durant le projet est que les données proposées dans le calculateur de la voiture dépendent de ce que le constructeur autorise à montrer. C'est pourquoi nous pouvons actuellement accéder uniquement à la liste des PID ci-dessus.
+ 
+Suivant la liste des objectifs proposés dans le cahier des charges, les données nous permettent d'observer si le conducteur ne se situe pas en sous ou sur régime, ce qui est possible de détecter via l'application.
+
 
 # Budget approximatif
+ 
+## Coût Matériel
+ 
+Le matériel utilisé est entièrement fourni et disponible au fablab et coûterait au maximum une centaine d'euros afin de le reproduire chez soi.
+ 
+Le souci reste d'avoir une voiture compatible avec le protocole CAN et possédant une grande variété de données proposées par le constructeur, ce qui n'à pas été forcément le cas pour nous au début, bloquant le proje dans sa réalisation.
+ 
+De plus, plusieurs sites donnant la compatibilité des voitures avec le protocole s'avéraient après nos tests erronés. Le meilleur moyen de savoir si la voiture est compatible reste de tester le projet dessus.
+ 
+## Temps de travail
+ 
+Comme présenté ci-dessus, la difficulté en terme de moyen est de trouver une voiture compatible c'est pourquoi nous avons passé beaucoup de temps pour mettre en place le protocole CAN (nous ne savions pas que le problème venais de la non compatibilité au début) tout en étant ralenti par les problème de connectique fragile entre la prise OBD et son adaptateur.
+ 
+Nous pouvons dire qu'en plus des séances proposées (en moyenne 2h15 par semaine) nous avons ajouté environ 3h de travail personnel sur ce projet.
+
 
 # Bilan du projet
 
