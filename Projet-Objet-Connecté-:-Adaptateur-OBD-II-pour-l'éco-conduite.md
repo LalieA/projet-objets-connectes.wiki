@@ -12,6 +12,8 @@ Notre équipe est composée de :
 
 En vue du contexte et des enjeux environnementaux actuels, il est de plus en plus important de poursuivre nos efforts dans la réduction de nos consommations d’énergies ainsi que des émissions de particules fines et de CO2. Ainsi, notre projet s'inscrit dans un cadre de revalorisation des véhicules thermiques en donnant la possibilité à leurs utilisateurs d'être informés de leurs écarts ou non par rapport à une conduite optimale de leur véhicule, qui pourrait tout à fait être un véhicule ancien (au tableau de bord bien souvent minimaliste), le protocole OBD-II ayant fait son apparition au début des années 2000.
 
+Comment récupérer des données pertinentes depuis la prise diagnotique OBD-II d'une voiture pour analyser la conduite de son utilisateur ?
+
 # Matériel utilisé
 
 Nous avons réalisé ce prototype avec le matériel suivant :
@@ -26,14 +28,12 @@ Le schéma de branchement, le guide d'installation et la documentation utilisate
 
 
 # Scénario d'utilisation
- 
-## Utilisation actuelle
- 
+  
 Afin de se rapprocher au mieux des objectifs présentés dans la section problématique et avec le temps que nous avions pour travailler sur ce projet, nous avons réussi à créer un prototype qui, à l'heure actuelle, collecte toutes les données disponibles sur les modèles suivants : 
 * Citroën C3 II de 2010.
 * Peugeot 508 Hybride de 2012
 
-Sur ces modèles, les données disponibles sont à minima :
+Sur ces modèles, les données disponibles sont a minima :
 * Charge moteur calculée en %, PID `0x04`
 * Température du liquide de refroidissement moteur en °C, PID `0x05`
 * Pression d’admission absolue en kPa, PID `0x0B`
@@ -48,37 +48,35 @@ Ces données sont très probablement disponibles également sur d'autres véhicu
 Après un traitement des données, nous pouvons obtenir différentes représentations comme par exemple les deux courbes suivantes, comparant l'évolution de la vitesse et du régime moteur sur un trajet de test, en fonction du temps :
  
 ![vitesse_regime](https://user-images.githubusercontent.com/120036074/211357325-6c078a29-eb1c-4fb1-b862-23e47ba056fe.png)
- 
-Nous avons malheureusement rencontré quelques difficultés décrites dans la partie "Bilan du projet" indépendantes de notres volonté, qui ne nous ont pas permis de réaliser un prototype de bout-en-bout (de la collecte des données à l'affichage en temps réel dans l'application), sans passer par un ordinateur intermédiaire.
+
 
  
-[VOIR CE QU'ON PEUT FAIRE SUR L'APPLICATION ET DIRE CE QU'ON PEUT AFFICHER]
+[VOIR CE QU'ON PEUT FAIRE SUR L'APPLICATION ET DIRE CE QU'ON PEUT AFFICHER REMI C'EST À TOI]
+
+
+Nous avons malheureusement rencontré quelques difficultés décrites dans la partie "Bilan du projet" indépendantes de notres volonté, qui ne nous ont pas permis de réaliser un prototype de bout-en-bout (de la collecte des données à l'affichage en temps réel dans l'application), sans passer par un ordinateur intermédiaire.
  
 
 # Budget approximatif
-## Coût Matériel
+## Coût matériel
  
-Le matériel utilisé est entièrement fourni et disponible au fablab et coûterait au maximum une centaine d'euros afin de le reproduire chez soi.
+Le matériel utilisé pour réaliser ce prototype a été entièrement fourni et est toujours disponible au FabLab de l'Ensimag, et coûterait au grand maximum une petite centaine d'euros afin de le reproduire chez soi.
  
-Le souci reste d'avoir une voiture compatible avec le protocole CAN et possédant une grande variété de données proposées par le constructeur, ce qui n'à pas été forcément le cas pour nous au début, bloquant le proje dans sa réalisation.
- 
-De plus, plusieurs sites donnant la compatibilité des voitures avec le protocole s'avéraient après nos tests erronés. Le meilleur moyen de savoir si la voiture est compatible reste de tester le projet dessus.
+Le soucis reste d'avoir une voiture compatible avec le protocole CAN sur l'OBD-II et possédant une grande variété de données proposées par le constructeur, ce qui n'a pas été forcément le cas pour nous au début et nous a bloqué pendant une bonne partie du projet. De plus, plusieurs sites donnant la compatibilité des voitures avec le protocole s'avéraient après nos tests erronés. Le meilleur moyen de savoir si la voiture est compatible reste de tester le projet dessus.
  
 ## Temps de travail
  
-Comme présenté ci-dessus, la difficulté en terme de moyen est de trouver une voiture compatible c'est pourquoi nous avons passé beaucoup de temps pour mettre en place le protocole CAN (nous ne savions pas que le problème venais de la non compatibilité au début) tout en étant ralenti par les problème de connectique fragile entre la prise OBD et son adaptateur.
+Comme présenté ci-dessus, la difficulté en terme de moyens est de trouver une voiture compatible. C'est pourquoi nous avons passé beaucoup de temps pour mettre en place la prise en charge du protocole CAN OBD-II (nous ne savions pas que le problème venait de la non compatibilité de notre véhicule et cherchions une erreur dans notre code et/ou nos branchements), tout en étant ralenti par les problèmes de connectiques fragiles entre la prise OBD et son adaptateur qui ont nécessité plusieurs soudures et causé des pertes de temps.
  
-Nous pouvons dire qu'en plus des séances proposées (en moyenne 2h15 par semaine) nous avons ajouté environ 3h de travail personnel sur ce projet.
+Nous pouvons dire qu'en plus des séances de projet proposées (en moyenne 2h15 par semaine) nous avons ajouté environ 10h de travail personnel cumulé sur ce projet pour l'ensemble du groupe.
 
 
 # Bilan du projet
-Ce projet est une base solide pour un travail sur l'exploitation des données disponibles sur la prise de diagnostique d'un véhicule automobile : il permet bien de récupérer ces données, de pouvoir les traiter, de les afficher sur une application cliente et de proposer, comme nous l'avons vu dans l'exemple précédent, d'étudier la conduite de l'utilisateur. Nous pouvons dire que compte tenu des ressources à notre disposition, nous avons répondu à notre problématique.
+Ce projet est une base solide pour un travail d'exploitation des données disponibles sur la prise de diagnostique d'un véhicule automobile : il permet bien de récupérer ces données, de pouvoir les traiter, de les afficher sur une application cliente et, comme nous l'avons vu dans l'exemple précédent, d'étudier la conduite de l'utilisateur. Nous pouvons dire que compte tenu des ressources à notre disposition, nous avons répondu à notre problématique.
  
 Le principal point que nous avons observé durant le projet est que les données proposées par le système de diagnotique d'un véhicule dépend de ce que le constructeur autorise à montrer, malgré le fait que le protocole OBD-II réponde à une norme ISO. C'est pour cela que nous ne pouvons actuellement n'accéder qu'aux données correspondant aux PIDs présentés précédemment.
 
-Pour l'instant, les données nous permettent d'observer les moments où le conducteur se situe en sous ou sur régime moteur via l'application.
-
-Néanmoins, nous avons rencontré plusieurs difficultés liées aux conditions de développement qui nécessitent d'avoir un véhicule à disposition, et du matériel fourni par le FabLab qui n'est pas toujours d'une très grande fiabilité et nous a fait perdre beucoup de temps. Ce fut le cas notamment du module bluetooth qui, malgré nos différentes configurations (changement de carte Arduino, changement de module bluetooth, changement du schéma de branchements, vérification au multimètre du pont diviseur de tension et de la tension dans la breadboard, ...), n'a pas réussi à fonctionner de manière déterministe. Nous avons donc préféré remplacer la liaison bluetooth entre le prototype et l'application par un système d'export/import des données récoltées. Nous n'avons donc pas de visualisation en temps réel des données sur l'application, mais nous les avons à posteriori.
+De plus, nous avons rencontré plusieurs difficultés liées aux conditions de développement qui nécessitent d'avoir un véhicule à disposition, et du matériel fourni par le FabLab qui n'est pas toujours d'une très grande fiabilité et nous a fait perdre beaucoup de temps. Ce fut le cas notamment du module bluetooth qui, malgré nos différentes configurations (changement de carte Arduino, changement de module bluetooth, changement du schéma de branchements, vérification au multimètre du pont diviseur de tension et de la tension dans la breadboard, ...), n'a pas réussi à fonctionner à chaque fois. Nous avons donc préféré remplacer la liaison bluetooth entre le prototype et l'application par un système d'export/import des données récoltées. Nous n'avons donc pas de visualisation en temps réel des données sur l'application, mais nous les avons a posteriori.
 
 
 # Poursuite du travail
