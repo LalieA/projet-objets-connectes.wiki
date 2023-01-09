@@ -31,7 +31,7 @@ Nous avons réalisé ce prototype avec le matériel suivant :
  
 Afin de se rapprocher au plus des objectifs présentés dans la section problématique, notre prototype actuellement récupère via l'Arduino, toutes les données possibles sur le modèle de voiture suivant : Citroën C3 de 2010.
  
-Sur ce modèle les données disponibles sont :
+Sur ce modèe les données disponible sont :
 - Charge moteur calculée en %, PID 0x04
 - Température du liquide de refroidissement moteur en °C, PID 0x05
 - Pression d’admission absolue en kPa, PID 0x0B
@@ -40,11 +40,11 @@ Sur ce modèle les données disponibles sont :
 - Température d’air d’admission en °C, PID 0x0F
 - Débit d’air mesuré par le débitmètre en g/s, PID 0x10
 - Pression de carburant dans la rampe d’injection en kPa, PID 0x23
-
+ 
 Après traitement des données nous obtenons par exemple les deux courbes suivantes, reliant la vitesse et le régime moteur, sur un trajet test :
-
-![vitesse_regime](https://user-images.githubusercontent.com/120036074/211354908-b2878a87-256f-4bc8-bbce-6cd94baf9ef8.png)
-
+ 
+[COURBE]
+ 
 Nous avons malheureusement rencontré des problèmes sur la liaison bluetooth, la liaison entre l'application et la carte Arduino à été faite par un transfert de fichier.
  
 [VOIR CE QU'ON PEUT FAIRE SUR L'APPLICATION ET DIRE CE QU'ON PEUT AFFICHER]
@@ -79,7 +79,7 @@ Nous pouvons dire qu'en plus des séances proposées (en moyenne 2h15 par semain
 # Poursuite du travail
 Bien que dans l'état actuel du développement notre prototype soit assez minimal, le projet reste néanmoins très ambitieux et propose une excellente base pour une poursuite du travail. Nous pourrions imaginer les améliorations suivantes :
 * Depuis l'Arduino, implémenter un algorithme permettant de vérifier les PIDs pris en charge par le véhicule et configurer à la volée l'interface de l'application en fonction de ce qui est visualisable ou non
-* Depuis l'Arduino, prototyper et implémenter la prise en charge d'autres protocoles de récupération des données, comme le KWP2000, qui permettrait de rendre compatible le module avec une plus large gamme de véhicules datant d'avant 2010
+* Depuis l'Arduino, prototyper et implémenter la prise en charge d'autres protocoles de récupération des données, comme le KWP2000, qui permettrait de rendre compatible le module avec une plus large gamme de véhicules datant d'avant 2010 (et aussi, avec un adaptateur, pouvoir l'exporter aux 2 roues)
 * Depuis l'application mobile, pouvoir visualiser les données en temps réel, sous la forme d'un tableau de bord virtuel
 * Depuis l'application mobile, pouvoir configurer le type de retour en fonction des préférences de l'utilisateur : retour en temps réel (tableau de bord, avec ou sans conseils), retour uniquement par des rétrospectives (après chaque trajet, chaque jour, chaque semaine, chaque mois, ...), etc.
 * Depuis l'application mobile, pouvoir proposer des conseils en temps réel sur la conduite :
@@ -93,3 +93,11 @@ Bien que dans l'état actuel du développement notre prototype soit assez minima
     * Rappel d'extinction des feux après être sorti d’un tunnel
 
 * Dans le cadre d'une simulation de l'industrialisation du projet, imaginer une architecture de données à grande échelle proposant une base de données répartie dans laquelle seraient présentes toutes les informations récoltées lors des trajets des utilisateurs, et y effectuer des analyses statistiques pour proposer des conseils de conduite plus pertinents (ex: déduire un comportement moyen du moteur pour la conduite d'une voiture X de telle année en fonction de tous les utilisateurs qui en possèdent une et utilisent ce module).
+
+# Références
+* [PIDs de l'OBD-II](https://en.wikipedia.org/wiki/OBD-II_PIDs)
+* [Protocoles, modes et PIDs de la norme OBD-II](https://www.elm327.fr/norme-obd/modes-obd/)
+* [Protocoles OBD-II supportés par les véhicules](https://obdplanet.com/obd2-protocol/#Which_OBD2_protocol_is_supported_by_my_vehicle)
+* [Documentation du kit de développement CAN-Bus OBD-II](https://docs.longan-labs.cc/1030002/), et [dépôt GitHub du fabriquant](https://github.com/Longan-Labs/Serial_CAN_Arduino)
+* [Documentation du module Bluetooth HC-05](https://www.gotronic.fr/pj2-guide-de-mise-en-marche-du-module-bluetooth-hc-1546.pdf)
+* Point d'entrée vers une extension au protocole KWP2000 : [Projet Arduino permettant d'envoyer des paquets de diagnostique aux véhicules du groupe PSA](https://github.com/ludwig-v/arduino-psa-diag)
