@@ -73,6 +73,8 @@ Nous pouvons dire qu'en plus des séances proposées (en moyenne 2h15 par semain
 
 
 # Bilan du projet
+Ce projet permet bien re récupérer des données d'une voiture en temps réel afin de pouvoir les traiter. Même si les composants hardware nous on posé problème, nous pouvons bien observé un tracé de vitesse et étudier si le comportement du conducteur aurait pu être amélioré dans son utilisation de l'accélérateur et de sa boîte de vitesse.
+
 
 # Poursuite du travail
 Bien que dans l'état actuel du développement notre prototype soit assez minimal, le projet reste néanmoins très ambitieux et propose une excellente base pour une poursuite du travail. Nous pourrions imaginer les améliorations suivantes :
