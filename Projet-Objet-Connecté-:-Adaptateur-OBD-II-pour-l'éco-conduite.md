@@ -40,11 +40,11 @@ Sur ce modèle les données disponibles sont :
 - Température d’air d’admission en °C, PID 0x0F
 - Débit d’air mesuré par le débitmètre en g/s, PID 0x10
 - Pression de carburant dans la rampe d’injection en kPa, PID 0x23
- 
+
 Après traitement des données nous obtenons par exemple les deux courbes suivantes, reliant la vitesse et le régime moteur, sur un trajet test :
- 
-![courbes](courbe_vitesse_regime.png)
- 
+
+![vitesse_regime](https://user-images.githubusercontent.com/120036074/211354908-b2878a87-256f-4bc8-bbce-6cd94baf9ef8.png)
+
 Nous avons malheureusement rencontré des problèmes sur la liaison bluetooth, la liaison entre l'application et la carte Arduino à été faite par un transfert de fichier.
  
 [VOIR CE QU'ON PEUT FAIRE SUR L'APPLICATION ET DIRE CE QU'ON PEUT AFFICHER]
