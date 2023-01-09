@@ -24,8 +24,6 @@ Nous avons réalisé ce prototype avec le matériel suivant :
 
 
 # Scénario d'utilisation
-
-# Scénario d'utilisation
  
 ## Utilisation actuelle
  
@@ -43,7 +41,7 @@ Sur ce modèe les données disponible sont :
  
 Après traitement des données nous obtenons par exemple les deux courbes suivantes, reliant la vitesse et le régime moteur, sur un trajet test :
  
-[COURBE]
+![vitesse_regime](https://user-images.githubusercontent.com/120036074/211357325-6c078a29-eb1c-4fb1-b862-23e47ba056fe.png)
  
 Nous avons malheureusement rencontré des problèmes sur la liaison bluetooth, la liaison entre l'application et la carte Arduino à été faite par un transfert de fichier.
  
