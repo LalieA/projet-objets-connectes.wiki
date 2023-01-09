@@ -22,6 +22,8 @@ Nous avons réalisé ce prototype avec le matériel suivant :
 - 1x résistance 1kΩ
 - 1x résistance 2,2kΩ
 
+Le schéma de branchement, le guide d'installation et la documentation utilisateur sont disponibles dans le README du dépot du projet.
+
 
 # Scénario d'utilisation
  
