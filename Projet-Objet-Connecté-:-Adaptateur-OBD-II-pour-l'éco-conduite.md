@@ -37,13 +37,13 @@ Bien que dans l'état actuel du développement notre prototype soit assez minima
 * Depuis l'application mobile, pouvoir visualiser les données en temps réel, sous la forme d'un tableau de bord virtuel
 * Depuis l'application mobile, pouvoir configurer le type de retour en fonction des préférences de l'utilisateur : retour en temps réel (tableau de bord, avec ou sans conseils), retour uniquement par des rétrospectives (après chaque trajet, chaque jour, chaque semaine, chaque mois, ...), etc.
 * Depuis l'application mobile, pouvoir proposer des conseils en temps réel sur la conduite :
-** Anticipation du freinage et vérification de l’utilisation du frein moteur lors des phases de freinage doux
-** Vérification de l’optimisation du rapport de vitesse
-** Analyse des types d’accélérations (conduite plus ou moins nerveuse)
-** Affichage de la consommation instantanée et de la consommation moyenne
-** Vérification du moteur allumé à l’arrêt
-** Calcul du temps d’arrêt en embouteillages pour conseiller d’arrêter le moteur au moment optimum
-** Divers rappels d’entretien du véhicule : pression des pneus, vérification des éclairages, passage du contrôle technique, prochaine révision
-** Rappel d'extinction des feux après être sorti d’un tunnel
+    * Anticipation du freinage et vérification de l’utilisation du frein moteur lors des phases de freinage doux
+    * Vérification de l’optimisation du rapport de vitesse
+    * Analyse des types d’accélérations (conduite plus ou moins nerveuse)
+    * Affichage de la consommation instantanée et de la consommation moyenne
+    * Vérification du moteur allumé à l’arrêt
+    * Calcul du temps d’arrêt en embouteillages pour conseiller d’arrêter le moteur au moment optimum
+    * Divers rappels d’entretien du véhicule : pression des pneus, vérification des éclairages, passage du contrôle technique, prochaine révision
+    * Rappel d'extinction des feux après être sorti d’un tunnel
 
 * Dans le cadre d'une simulation de l'industrialisation du projet, imaginer une architecture de données à grande échelle proposant une base de données répartie dans laquelle seraient présentes toutes les informations récoltées lors des trajets des utilisateurs, et y effectuer des analyses statistiques pour proposer des conseils de conduite plus pertinents (ex: déduire un comportement moyen du moteur pour la conduite d'une voiture X de telle année en fonction de tous les utilisateurs qui en possèdent une et utilisent ce module).
