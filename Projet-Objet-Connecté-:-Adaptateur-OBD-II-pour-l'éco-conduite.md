@@ -1,0 +1,49 @@
+# Description du projet
+
+L'objectif de ce projet est de proposer un système reliant un véhicule automobile et une application mobile permettant d’utiliser les données de la voiture en temps réel, dans le but de conseiller l’utilisateur dans sa conduite et l'inviter à adopter une conduite éco-responsable. Cela se traduit par un tableau de bord et des conseils de conduite en temps réel ainsi que d'une rétrospective des trajets passés, pour réduire la consommation de carburant en adoptant des gestes simples.
+
+## L'équipe
+Notre équipe est composée de :
+* Lalie Arnoud, développeuse embarquée côté bluetooth / applicatif et prototypage matériel
+* Quentin Blasiak, développeur embarqué côté OBD-II / CAN
+* Rémi Pache--Petitcolas, développeur Flutter pour l'application mobile
+
+# Problématique
+
+En vue du contexte et des enjeux environnementaux actuels, il est de plus en plus important de poursuivre nos efforts dans la réduction de nos consommations d’énergies ainsi que des émissions de particules fines et de CO2. Ainsi, notre projet s'inscrit dans un cadre de revalorisation des véhicules thermiques en donnant la possibilité à leurs utilisateurs d'être informés de leurs écarts ou non par rapport à une conduite optimale de leur véhicule, qui pourrait tout à fait être un véhicule ancien (au tableau de bord bien souvent minimaliste), le protocole OBD-II ayant fait son apparition au début des années 2000.
+
+# Matériel utilisé
+
+Nous avons réalisé ce prototype avec le matériel suivant :
+- 1x [Arduino Uno](https://www.gotronic.fr/art-carte-arduino-uno-12420.htm)
+- 1x [module Bluetooth HC05](https://www.gotronic.fr/art-module-bluetooth-hc05-26097.htm)
+- 1x [kit CAN OBD-II](https://www.gotronic.fr/art-kit-obd-ii-can-bus-114991438-27341.htm) ([Documentation](https://docs.longan-labs.cc/1030001/))
+- 1x [Breadboard](https://www.gotronic.fr/art-plaque-de-montage-rapide-6858.htm) et [câbles jumper](https://www.gotronic.fr/art-pack-de-cables-de-connexion-12411.htm)
+- 1x résistance 1kΩ
+- 1x résistance 2,2kΩ
+
+
+# Scénario d'utilisation
+
+
+# Budget approximatif
+
+# Bilan du projet
+
+# Poursuite du travail
+Bien que dans l'état actuel du développement notre prototype soit assez minimal, le projet reste néanmoins très ambitieux et propose une excellente base pour une poursuite du travail. Nous pourrions imaginer les améliorations suivantes :
+* Depuis l'Arduino, implémenter un algorithme permettant de vérifier les PIDs pris en charge par le véhicule et configurer à la volée l'interface de l'application en fonction de ce qui est visualisable ou non
+* Depuis l'Arduino, prototyper et implémenter la prise en charge d'autres protocoles de récupération des données, comme le KWP2000, qui permettrait de rendre compatible le module avec une plus large gamme de véhicules datant d'avant 2010
+* Depuis l'application mobile, pouvoir visualiser les données en temps réel, sous la forme d'un tableau de bord virtuel
+* Depuis l'application mobile, pouvoir configurer le type de retour en fonction des préférences de l'utilisateur : retour en temps réel (tableau de bord, avec ou sans conseils), retour uniquement par des rétrospectives (après chaque trajet, chaque jour, chaque semaine, chaque mois, ...), etc.
+* Depuis l'application mobile, pouvoir proposer des conseils en temps réel sur la conduite :
+** Anticipation du freinage et vérification de l’utilisation du frein moteur lors des phases de freinage doux
+** Vérification de l’optimisation du rapport de vitesse
+** Analyse des types d’accélérations (conduite plus ou moins nerveuse)
+** Affichage de la consommation instantanée et de la consommation moyenne
+** Vérification du moteur allumé à l’arrêt
+** Calcul du temps d’arrêt en embouteillages pour conseiller d’arrêter le moteur au moment optimum
+** Divers rappels d’entretien du véhicule : pression des pneus, vérification des éclairages, passage du contrôle technique, prochaine révision
+** Rappel d'extinction des feux après être sorti d’un tunnel
+
+* Dans le cadre d'une simulation de l'industrialisation du projet, imaginer une architecture de données à grande échelle proposant une base de données répartie dans laquelle seraient présentes toutes les informations récoltées lors des trajets des utilisateurs, et y effectuer des analyses statistiques pour proposer des conseils de conduite plus pertinents (ex: déduire un comportement moyen du moteur pour la conduite d'une voiture X de telle année en fonction de tous les utilisateurs qui en possèdent une et utilisent ce module).
