@@ -56,7 +56,9 @@ Dans l'application, on peut utiliser le bouton "Importer des données" pour impo
 
 En plus du retour direct, l'application donne des conseils de conduite (en rouge). Elle trace également des courbes représentant l'historique de la vitesse et du régime moteur.
 
-![vitesse_regime](https://github.com/LalieA/projet-objets-connectes/blob/main/doc/app2.png?raw=true)
+![app_arret](https://github.com/LalieA/projet-objets-connectes/blob/main/doc/app2.png?raw=true) ![app_marche](
+https://github.com/LalieA/projet-objets-connectes/blob/main/doc/app3.png?raw=true)
+
 
 Nous avons malheureusement rencontré quelques difficultés décrites dans la partie "Bilan du projet" indépendantes de notres volonté, qui ne nous ont pas permis de réaliser un prototype de bout-en-bout (de la collecte des données à l'affichage en temps réel dans l'application), sans passer par un ordinateur intermédiaire.
  
