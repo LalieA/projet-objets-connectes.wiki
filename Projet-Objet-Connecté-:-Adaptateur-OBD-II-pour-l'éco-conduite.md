@@ -44,6 +44,10 @@ Sur ces modèles, les données disponibles sont a minima :
 * Pression de carburant dans la rampe d’injection en kPa, PID `0x23`
 
 Ces données sont très probablement disponibles également sur d'autres véhicules mais nous n'avons pas eu l'occasion de réellement travailler sur d'autres modèles que ceux-ci.
+
+Voici une photo du branchement effectué lors des tests : 
+
+![Photo_Projet](https://user-images.githubusercontent.com/120036074/211567085-80c0f8b2-be94-4111-8c1c-efbf6b0646e9.jpg)
  
 Après un traitement des données, nous pouvons obtenir différentes représentations comme par exemple les deux courbes suivantes, comparant l'évolution de la vitesse et du régime moteur sur un trajet de test, en fonction du temps :
  
