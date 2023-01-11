@@ -63,6 +63,8 @@ En plus du retour direct, l'application donne des conseils de conduite (en rouge
 ![app_arret](https://github.com/LalieA/projet-objets-connectes/blob/main/doc/app2.png?raw=true) ![app_marche](
 https://github.com/LalieA/projet-objets-connectes/blob/main/doc/app3.png?raw=true)
 
+Une vidéo de démonstration est disponible à l'adresse suivante : https://youtu.be/ifklnxkWpAQ
+
 
 Nous avons malheureusement rencontré quelques difficultés décrites dans la partie "Bilan du projet" indépendantes de notres volonté, qui ne nous ont pas permis de réaliser un prototype de bout-en-bout (de la collecte des données à l'affichage en temps réel dans l'application), sans passer par un ordinateur intermédiaire.
  
